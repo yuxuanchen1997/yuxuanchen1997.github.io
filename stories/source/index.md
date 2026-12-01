@@ -3,6 +3,7 @@ title: Daily Stories
 layout: page
 ---
 
+- 2026-12-01 — [The Emerald Link](2026/12/01/)
 - 2026-11-30 — [The Register Orchard](2026/11/30/)
 - 2026-11-29 — [The Folded Road](2026/11/29/)
 - 2026-11-28 — [The Indoor Weather Office](2026/11/28/)
