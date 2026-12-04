@@ -3,6 +3,7 @@ title: Daily Stories
 layout: page
 ---
 
+- 2026-12-04 — [The Eighth Step](2026/12/04/)
 - 2026-12-03 — [The Cat Who Cleared the Morning](2026/12/03/)
 - 2026-12-02 — [Platform for Small Rivers](2026/12/02/)
 - 2026-12-01 — [The Emerald Link](2026/12/01/)
