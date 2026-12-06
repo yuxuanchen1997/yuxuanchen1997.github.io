@@ -3,6 +3,7 @@ title: Daily Stories
 layout: page
 ---
 
+- 2026-12-06 — [The Softness Alert](2026/12/06/)
 - 2026-12-05 — [The Lagoon of Cups](2026/12/05/)
 - 2026-12-04 — [The Eighth Step](2026/12/04/)
 - 2026-12-03 — [The Cat Who Cleared the Morning](2026/12/03/)
