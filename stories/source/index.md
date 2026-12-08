@@ -3,6 +3,7 @@ title: Daily Stories
 layout: page
 ---
 
+- 2026-12-08 — [The Municipal Oak](2026/12/08/)
 - 2026-12-07 — [The Edible Tomorrow](2026/12/07/)
 - 2026-12-06 — [The Softness Alert](2026/12/06/)
 - 2026-12-05 — [The Lagoon of Cups](2026/12/05/)
