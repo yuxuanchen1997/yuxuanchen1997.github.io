@@ -3,6 +3,7 @@ title: Daily Stories
 layout: page
 ---
 
+- 2026-12-10 — [The Indigo Detour](2026/12/10/)
 - 2026-12-09 — [The Horizon in the Trunk](2026/12/09/)
 - 2026-12-08 — [The Municipal Oak](2026/12/08/)
 - 2026-12-07 — [The Edible Tomorrow](2026/12/07/)
