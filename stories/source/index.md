@@ -3,6 +3,7 @@ title: Daily Stories
 layout: page
 ---
 
+- 2026-12-12 — [When the Garden Was Ready](2026/12/12/)
 - 2026-12-11 — [A Grain of Tuesday](2026/12/11/)
 - 2026-12-10 — [The Indigo Detour](2026/12/10/)
 - 2026-12-09 — [The Horizon in the Trunk](2026/12/09/)
