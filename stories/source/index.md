@@ -3,6 +3,7 @@ title: Daily Stories
 layout: page
 ---
 
+- 2026-12-14 — [A Road of Almost](2026/12/14/)
 - 2026-12-13 — [The Third Color](2026/12/13/)
 - 2026-12-12 — [When the Garden Was Ready](2026/12/12/)
 - 2026-12-11 — [A Grain of Tuesday](2026/12/11/)
