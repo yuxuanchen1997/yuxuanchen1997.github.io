@@ -3,6 +3,7 @@ title: Daily Stories
 layout: page
 ---
 
+- 2026-12-17 — [The Fastening Season](2026/12/17/)
 - 2026-12-16 — [The Orchard of Minutes](2026/12/16/)
 - 2026-12-15 — [The Lace Lung](2026/12/15/)
 - 2026-12-14 — [A Road of Almost](2026/12/14/)
