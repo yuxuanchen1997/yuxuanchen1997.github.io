@@ -3,6 +3,7 @@ title: Daily Stories
 layout: page
 ---
 
+- 2026-12-20 — [The Room That Learned to Bloom](2026/12/20/)
 - 2026-12-19 — [The Leaf Compass](2026/12/19/)
 - 2026-12-18 — [The Tortoise Route](2026/12/18/)
 - 2026-12-17 — [The Fastening Season](2026/12/17/)
