@@ -3,6 +3,7 @@ title: Daily Stories
 layout: page
 ---
 
+- 2026-12-25 — [The River’s Handwriting](2026/12/25/)
 - 2026-12-24 — [The Yellow Errand](2026/12/24/)
 - 2026-12-23 — [The Timely Lake](2026/12/23/)
 - 2026-12-22 — [The Sky Cook](2026/12/22/)
